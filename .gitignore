@@ -1,0 +1,8 @@
+notes
+prototypes
+*.png
+yolo
+camera1photos
+camera2photos
+trained_model
+__pycache__
